@@ -58,7 +58,7 @@ public class AdminAuthController {
     @GetMapping("/kaptcha")
     public Object kaptcha(HttpServletRequest request) {
         String kaptcha = doKaptcha(request);
-        if (kaptcha != null) {git init
+        if (kaptcha != null) {
             return ResponseUtil.ok(kaptcha);
         }
         return ResponseUtil.fail();
